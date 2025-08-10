@@ -7,7 +7,7 @@ class HomeBindings extends Bindings{
   void dependencies() {
     // TODO: implement dependencies
     Get.put(HomeRepository());
-    Get.put(HomeController());
+    Get.lazyPut<HomeController>(() => HomeController());
 
   }
 

@@ -9,21 +9,26 @@ class HomeRepository extends GetxService {
     try {
       String jsonString = await rootBundle.loadString('assets/json/list.json');
       final Map<String, dynamic> mapData = jsonDecode(jsonString);
-      final homeData = HomeData.fromJson(mapData);
+      final HomeData homeData = HomeData.fromJson(mapData);
 
       final Map<String, List<Items>> grouped = groupBy(
         homeData.items,
-            (Items item) => item.category,
+        (Items item) => item.category,
       );
 
       // sort items by title
-      grouped.forEach((key, value) {
-        value.sort((a, b) => a.title.compareTo(b.title));
+      grouped.forEach((String key, List<Items> value) {
+        value.sort((Items a, Items b) => a.title.compareTo(b.title));
       });
 
       // sort categories ascending and return a sorted map
-      final sortedEntries = grouped.entries.toList()
-        ..sort((a, b) => a.key.compareTo(b.key));
+      final List<MapEntry<String, List<Items>>> sortedEntries =
+          grouped.entries.toList()..sort(
+            (
+              MapEntry<String, List<Items>> a,
+              MapEntry<String, List<Items>> b,
+            ) => a.key.compareTo(b.key),
+          );
 
       return Map.fromEntries(sortedEntries);
     } catch (e) {
