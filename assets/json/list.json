@@ -1,0 +1,1243 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "image": "https://picsum.photos/300/200?random=1",
+      "title": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "description": "Premium wireless headphones with noise cancellation and 30-hour battery life. Crystal clear audio quality with deep bass response."
+    },
+    {
+      "id": 2,
+      "image": "https://picsum.photos/300/200?random=2",
+      "title": "Organic Cotton T-Shirt",
+      "category": "Clothing",
+      "description": "Soft, breathable organic cotton t-shirt available in multiple colors. Sustainable fashion choice with comfortable fit."
+    },
+    {
+      "id": 3,
+      "image": "https://picsum.photos/300/200?random=3",
+      "title": "Smart Fitness Watch",
+      "category": "Electronics",
+      "description": "Advanced fitness tracking with heart rate monitor, GPS, and smartphone notifications. Water-resistant design for active lifestyles."
+    },
+    {
+      "id": 4,
+      "image": "https://picsum.photos/300/200?random=4",
+      "title": "Artisan Coffee Beans",
+      "category": "Food & Beverage",
+      "description": "Single-origin coffee beans roasted to perfection. Rich, full-bodied flavor with notes of chocolate and caramel."
+    },
+    {
+      "id": 5,
+      "image": "https://picsum.photos/300/200?random=5",
+      "title": "Yoga Mat Premium",
+      "category": "Sports & Fitness",
+      "description": "Non-slip yoga mat with extra cushioning for comfort. Eco-friendly materials with alignment guides printed on surface."
+    },
+    {
+      "id": 6,
+      "image": "https://picsum.photos/300/200?random=6",
+      "title": "Leather Laptop Bag",
+      "category": "Accessories",
+      "description": "Professional genuine leather laptop bag with multiple compartments. Durable construction suitable for business and travel."
+    },
+    {
+      "id": 7,
+      "image": "https://picsum.photos/300/200?random=7",
+      "title": "Indoor Plant Collection",
+      "category": "Home & Garden",
+      "description": "Set of three air-purifying indoor plants in decorative ceramic pots. Low maintenance and beginner-friendly varieties."
+    },
+    {
+      "id": 8,
+      "image": "https://picsum.photos/300/200?random=8",
+      "title": "Cookbook Mediterranean",
+      "category": "Books",
+      "description": "Comprehensive guide to Mediterranean cuisine with over 200 authentic recipes. Beautiful photography and step-by-step instructions."
+    },
+    {
+      "id": 9,
+      "image": "https://picsum.photos/300/200?random=9",
+      "title": "Wireless Charging Pad",
+      "category": "Electronics",
+      "description": "Fast wireless charging station compatible with all Qi-enabled devices. Sleek design with LED indicator and overcharge protection."
+    },
+    {
+      "id": 10,
+      "image": "https://picsum.photos/300/200?random=10",
+      "title": "Ceramic Dinnerware Set",
+      "category": "Home & Kitchen",
+      "description": "16-piece ceramic dinnerware set in modern minimalist design. Dishwasher and microwave safe for everyday use."
+    },
+    {
+      "id": 11,
+      "image": "https://picsum.photos/300/200?random=11",
+      "title": "Running Shoes Athletic",
+      "category": "Sports & Fitness",
+      "description": "Lightweight running shoes with responsive cushioning and breathable mesh upper. Designed for comfort during long-distance runs."
+    },
+    {
+      "id": 12,
+      "image": "https://picsum.photos/300/200?random=12",
+      "title": "Essential Oil Diffuser",
+      "category": "Home & Garden",
+      "description": "Ultrasonic aromatherapy diffuser with color-changing LED lights. Creates a relaxing atmosphere with your favorite essential oils."
+    },
+    {
+      "id": 13,
+      "image": "https://picsum.photos/300/200?random=13",
+      "title": "Mechanical Keyboard",
+      "category": "Electronics",
+      "description": "RGB backlit mechanical keyboard with tactile switches. Perfect for gaming and typing with customizable key lighting effects."
+    },
+    {
+      "id": 14,
+      "image": "https://picsum.photos/300/200?random=14",
+      "title": "Denim Jacket Classic",
+      "category": "Clothing",
+      "description": "Timeless denim jacket with vintage wash finish. Versatile piece that pairs well with any casual outfit for year-round wear."
+    },
+    {
+      "id": 15,
+      "image": "https://picsum.photos/300/200?random=15",
+      "title": "Protein Powder Vanilla",
+      "category": "Health & Wellness",
+      "description": "High-quality whey protein powder with natural vanilla flavor. Supports muscle growth and recovery after workouts."
+    },
+    {
+      "id": 16,
+      "image": "https://picsum.photos/300/200?random=16",
+      "title": "Travel Backpack",
+      "category": "Travel",
+      "description": "Durable travel backpack with multiple compartments and laptop sleeve. TSA-friendly design perfect for business trips and adventures."
+    },
+    {
+      "id": 17,
+      "image": "https://picsum.photos/300/200?random=17",
+      "title": "Board Game Strategy",
+      "category": "Toys & Games",
+      "description": "Award-winning strategy board game for 2-4 players. Engaging gameplay that combines resource management with tactical planning."
+    },
+    {
+      "id": 18,
+      "image": "https://picsum.photos/300/200?random=18",
+      "title": "Skincare Set Organic",
+      "category": "Beauty",
+      "description": "Complete organic skincare routine with cleanser, toner, and moisturizer. Natural ingredients suitable for all skin types."
+    },
+    {
+      "id": 19,
+      "image": "https://picsum.photos/300/200?random=19",
+      "title": "Stainless Steel Water Bottle",
+      "category": "Sports & Fitness",
+      "description": "Insulated stainless steel water bottle keeps drinks cold for 24 hours or hot for 12 hours. Leak-proof design with wide mouth opening."
+    },
+    {
+      "id": 20,
+      "image": "https://picsum.photos/300/200?random=20",
+      "title": "Wall Art Canvas Print",
+      "category": "Home Decor",
+      "description": "Modern abstract canvas wall art in vibrant colors. Ready to hang artwork that adds personality to any living space."
+    },
+    {
+      "id": 21,
+      "image": "https://picsum.photos/300/200?random=21",
+      "title": "Gaming Mouse Wireless",
+      "category": "Electronics",
+      "description": "High-precision wireless gaming mouse with programmable buttons and adjustable DPI settings. Ergonomic design for extended gaming sessions."
+    },
+    {
+      "id": 22,
+      "image": "https://picsum.photos/300/200?random=22",
+      "title": "Wool Sweater Knit",
+      "category": "Clothing",
+      "description": "Cozy wool knit sweater perfect for cold weather. Classic design with ribbed cuffs and hem in neutral color options."
+    },
+    {
+      "id": 23,
+      "image": "https://picsum.photos/300/200?random=23",
+      "title": "Green Tea Organic",
+      "category": "Food & Beverage",
+      "description": "Premium organic green tea leaves with delicate flavor and natural antioxidants. Sourced from sustainable tea gardens."
+    },
+    {
+      "id": 24,
+      "image": "https://picsum.photos/300/200?random=24",
+      "title": "Desk Lamp LED",
+      "category": "Home & Office",
+      "description": "Adjustable LED desk lamp with touch controls and USB charging port. Energy-efficient lighting with multiple brightness levels."
+    },
+    {
+      "id": 25,
+      "image": "https://picsum.photos/300/200?random=25",
+      "title": "Hiking Boots Waterproof",
+      "category": "Sports & Fitness",
+      "description": "Waterproof hiking boots with ankle support and rugged sole. Built for outdoor adventures on challenging terrain."
+    },
+    {
+      "id": 26,
+      "image": "https://picsum.photos/300/200?random=26",
+      "title": "Jewelry Box Wooden",
+      "category": "Accessories",
+      "description": "Handcrafted wooden jewelry box with velvet-lined compartments. Elegant storage solution for rings, necklaces, and earrings."
+    },
+    {
+      "id": 27,
+      "image": "https://picsum.photos/300/200?random=27",
+      "title": "Smart Thermostat",
+      "category": "Home & Garden",
+      "description": "WiFi-enabled smart thermostat with smartphone app control. Energy-saving features and programmable temperature schedules."
+    },
+    {
+      "id": 28,
+      "image": "https://picsum.photos/300/200?random=28",
+      "title": "Fiction Novel Bestseller",
+      "category": "Books",
+      "description": "Gripping contemporary fiction novel by acclaimed author. Page-turning story that explores themes of family, love, and resilience."
+    },
+    {
+      "id": 29,
+      "image": "https://picsum.photos/300/200?random=29",
+      "title": "Bluetooth Speaker Portable",
+      "category": "Electronics",
+      "description": "Compact Bluetooth speaker with powerful sound and long battery life. Waterproof design perfect for outdoor activities."
+    },
+    {
+      "id": 30,
+      "image": "https://picsum.photos/300/200?random=30",
+      "title": "Cast Iron Skillet",
+      "category": "Home & Kitchen",
+      "description": "Pre-seasoned cast iron skillet perfect for searing, baking, and frying. Durable construction that improves with age and use."
+    },
+    {
+      "id": 31,
+      "image": "https://picsum.photos/300/200?random=31",
+      "title": "Resistance Bands Set",
+      "category": "Sports & Fitness",
+      "description": "Complete resistance bands workout set with multiple resistance levels. Includes door anchor and exercise guide for full-body training."
+    },
+    {
+      "id": 32,
+      "image": "https://picsum.photos/300/200?random=32",
+      "title": "Succulent Garden Kit",
+      "category": "Home & Garden",
+      "description": "DIY succulent garden kit with assorted plants and decorative containers. Perfect for beginners with minimal care requirements."
+    },
+    {
+      "id": 33,
+      "image": "https://picsum.photos/300/200?random=33",
+      "title": "Webcam HD 1080p",
+      "category": "Electronics",
+      "description": "High-definition webcam with auto-focus and built-in microphone. Ideal for video conferencing, streaming, and online meetings."
+    },
+    {
+      "id": 34,
+      "image": "https://picsum.photos/300/200?random=34",
+      "title": "Silk Scarf Designer",
+      "category": "Accessories",
+      "description": "Luxurious silk scarf with hand-painted floral design. Versatile accessory that adds elegance to any outfit."
+    },
+    {
+      "id": 35,
+      "image": "https://picsum.photos/300/200?random=35",
+      "title": "Multivitamin Daily",
+      "category": "Health & Wellness",
+      "description": "Complete daily multivitamin with essential nutrients and minerals. Supports overall health and immune system function."
+    },
+    {
+      "id": 36,
+      "image": "https://picsum.photos/300/200?random=36",
+      "title": "Travel Pillow Memory Foam",
+      "category": "Travel",
+      "description": "Ergonomic memory foam travel pillow with removable cover. Provides comfortable neck support during long flights and car rides."
+    },
+    {
+      "id": 37,
+      "image": "https://picsum.photos/300/200?random=37",
+      "title": "Puzzle 1000 Piece",
+      "category": "Toys & Games",
+      "description": "Beautiful 1000-piece jigsaw puzzle featuring stunning landscape photography. Challenging and relaxing activity for puzzle enthusiasts."
+    },
+    {
+      "id": 38,
+      "image": "https://picsum.photos/300/200?random=38",
+      "title": "Lipstick Matte Finish",
+      "category": "Beauty",
+      "description": "Long-lasting matte lipstick in trending shade. Comfortable formula that doesn't dry out lips while providing full coverage."
+    },
+    {
+      "id": 39,
+      "image": "https://picsum.photos/300/200?random=39",
+      "title": "Dumbbells Adjustable",
+      "category": "Sports & Fitness",
+      "description": "Space-saving adjustable dumbbells with quick-change weight system. Perfect for home gym workouts with weights from 5-50 lbs."
+    },
+    {
+      "id": 40,
+      "image": "https://picsum.photos/300/200?random=40",
+      "title": "Throw Pillow Decorative",
+      "category": "Home Decor",
+      "description": "Soft decorative throw pillow with geometric pattern. Adds color and comfort to sofas, beds, and accent chairs."
+    },
+    {
+      "id": 41,
+      "image": "https://picsum.photos/300/200?random=41",
+      "title": "Tablet Stand Adjustable",
+      "category": "Electronics",
+      "description": "Universal tablet stand with 360-degree rotation and height adjustment. Compatible with tablets and smartphones of all sizes."
+    },
+    {
+      "id": 42,
+      "image": "https://picsum.photos/300/200?random=42",
+      "title": "Winter Coat Insulated",
+      "category": "Clothing",
+      "description": "Warm insulated winter coat with removable hood and multiple pockets. Weather-resistant outer shell keeps you dry and comfortable."
+    },
+    {
+      "id": 43,
+      "image": "https://picsum.photos/300/200?random=43",
+      "title": "Dark Chocolate Premium",
+      "category": "Food & Beverage",
+      "description": "Artisan dark chocolate bar with 70% cacao content. Rich, complex flavor with hints of fruit and nuts from single-origin beans."
+    },
+    {
+      "id": 44,
+      "image": "https://picsum.photos/300/200?random=44",
+      "title": "Office Chair Ergonomic",
+      "category": "Home & Office",
+      "description": "Ergonomic office chair with lumbar support and adjustable height. Breathable mesh back and padded seat for all-day comfort."
+    },
+    {
+      "id": 45,
+      "image": "https://picsum.photos/300/200?random=45",
+      "title": "Trail Running Shoes",
+      "category": "Sports & Fitness",
+      "description": "Lightweight trail running shoes with aggressive tread pattern and rock protection. Built for off-road adventures and rugged terrain."
+    },
+    {
+      "id": 46,
+      "image": "https://picsum.photos/300/200?random=46",
+      "title": "Watch Band Leather",
+      "category": "Accessories",
+      "description": "Genuine leather watch band with classic stitching detail. Premium replacement strap available in multiple sizes and colors."
+    },
+    {
+      "id": 47,
+      "image": "https://picsum.photos/300/200?random=47",
+      "title": "Security Camera Wireless",
+      "category": "Home & Garden",
+      "description": "Wireless security camera with night vision and motion detection. Mobile app allows remote monitoring and instant alerts."
+    },
+    {
+      "id": 48,
+      "image": "https://picsum.photos/300/200?random=48",
+      "title": "Self-Help Book Mindfulness",
+      "category": "Books",
+      "description": "Practical guide to mindfulness and meditation techniques. Evidence-based strategies for reducing stress and improving mental clarity."
+    },
+    {
+      "id": 49,
+      "image": "https://picsum.photos/300/200?random=49",
+      "title": "Phone Case Protective",
+      "category": "Electronics",
+      "description": "Durable phone case with reinforced corners and raised edges. Military-grade drop protection without adding bulk to your device."
+    },
+    {
+      "id": 50,
+      "image": "https://picsum.photos/300/200?random=50",
+      "title": "Cutting Board Bamboo",
+      "category": "Home & Kitchen",
+      "description": "Sustainable bamboo cutting board with juice groove and non-slip feet. Naturally antimicrobial surface gentle on knife blades."
+    },
+    {
+      "id": 51,
+      "image": "https://picsum.photos/300/200?random=51",
+      "title": "Foam Roller High Density",
+      "category": "Sports & Fitness",
+      "description": "High-density foam roller for muscle recovery and injury prevention. Helps improve flexibility and reduce muscle soreness after workouts."
+    },
+    {
+      "id": 52,
+      "image": "https://picsum.photos/300/200?random=52",
+      "title": "Herb Garden Indoor",
+      "category": "Home & Garden",
+      "description": "Complete indoor herb garden with seeds, pots, and growing medium. Grow fresh basil, cilantro, and parsley year-round indoors."
+    },
+    {
+      "id": 53,
+      "image": "https://picsum.photos/300/200?random=53",
+      "title": "Monitor Stand Dual",
+      "category": "Electronics",
+      "description": "Dual monitor stand with adjustable height and tilt. Supports two monitors up to 27 inches for improved productivity and workspace organization."
+    },
+    {
+      "id": 54,
+      "image": "https://picsum.photos/300/200?random=54",
+      "title": "Baseball Cap Adjustable",
+      "category": "Accessories",
+      "description": "Classic baseball cap with adjustable strap and curved brim. Comfortable cotton construction with embroidered logo design."
+    },
+    {
+      "id": 55,
+      "image": "https://picsum.photos/300/200?random=55",
+      "title": "Probiotics Supplement",
+      "category": "Health & Wellness",
+      "description": "Advanced probiotic supplement with multiple bacterial strains. Supports digestive health and immune system function with delayed-release capsules."
+    },
+    {
+      "id": 56,
+      "image": "https://picsum.photos/300/200?random=56",
+      "title": "Luggage Set Hardside",
+      "category": "Travel",
+      "description": "Three-piece hardside luggage set with TSA-approved locks and 360-degree spinner wheels. Durable polycarbonate shell protects belongings."
+    },
+    {
+      "id": 57,
+      "image": "https://picsum.photos/300/200?random=57",
+      "title": "Card Game Family",
+      "category": "Toys & Games",
+      "description": "Fun family card game suitable for ages 8 and up. Easy to learn with quick rounds that keep everyone engaged and entertained."
+    },
+    {
+      "id": 58,
+      "image": "https://picsum.photos/300/200?random=58",
+      "title": "Face Mask Hydrating",
+      "category": "Beauty",
+      "description": "Hydrating face mask with hyaluronic acid and vitamin E. Single-use sheet mask provides intense moisture for dry and dehydrated skin."
+    },
+    {
+      "id": 59,
+      "image": "https://picsum.photos/300/200?random=59",
+      "title": "Jump Rope Speed",
+      "category": "Sports & Fitness",
+      "description": "Professional speed jump rope with lightweight handles and smooth ball bearings. Perfect for cardio workouts and boxing training."
+    },
+    {
+      "id": 60,
+      "image": "https://picsum.photos/300/200?random=60",
+      "title": "Mirror Wall Mounted",
+      "category": "Home Decor",
+      "description": "Large wall-mounted mirror with decorative frame. Creates illusion of space while adding light and elegance to any room."
+    },
+    {
+      "id": 61,
+      "image": "https://picsum.photos/300/200?random=61",
+      "title": "Power Bank Portable",
+      "category": "Electronics",
+      "description": "High-capacity portable power bank with fast charging capability. Multiple USB ports allow charging of multiple devices simultaneously."
+    },
+    {
+      "id": 62,
+      "image": "https://picsum.photos/300/200?random=62",
+      "title": "Jeans Straight Leg",
+      "category": "Clothing",
+      "description": "Classic straight-leg jeans in premium denim with comfortable stretch. Timeless style that works with any casual or semi-casual outfit."
+    },
+    {
+      "id": 63,
+      "image": "https://picsum.photos/300/200?random=63",
+      "title": "Honey Raw Organic",
+      "category": "Food & Beverage",
+      "description": "Pure raw organic honey from local beekeepers. Unprocessed honey retains natural enzymes and has rich, complex floral flavors."
+    },
+    {
+      "id": 64,
+      "image": "https://picsum.photos/300/200?random=64",
+      "title": "Standing Desk Converter",
+      "category": "Home & Office",
+      "description": "Adjustable standing desk converter that transforms any desk into a sit-stand workstation. Promotes better posture and reduces back strain."
+    },
+    {
+      "id": 65,
+      "image": "https://picsum.photos/300/200?random=65",
+      "title": "Swim Goggles Anti-Fog",
+      "category": "Sports & Fitness",
+      "description": "Professional swim goggles with anti-fog coating and UV protection. Comfortable silicone seal provides watertight fit for competitive swimming."
+    },
+    {
+      "id": 66,
+      "image": "https://picsum.photos/300/200?random=66",
+      "title": "Wallet Leather Minimalist",
+      "category": "Accessories",
+      "description": "Slim leather wallet with RFID blocking technology. Minimalist design holds essential cards and cash without creating bulk in your pocket."
+    },
+    {
+      "id": 67,
+      "image": "https://picsum.photos/300/200?random=67",
+      "title": "Solar Lights Garden",
+      "category": "Home & Garden",
+      "description": "Solar-powered garden lights with automatic on/off sensor. Weather-resistant design provides ambient lighting along pathways and flower beds."
+    },
+    {
+      "id": 68,
+      "image": "https://picsum.photos/300/200?random=68",
+      "title": "Biography Inspiring",
+      "category": "Books",
+      "description": "Inspiring biography of a remarkable leader who overcame adversity. Compelling narrative that offers valuable life lessons and motivation."
+    },
+    {
+      "id": 69,
+      "image": "https://picsum.photos/300/200?random=69",
+      "title": "Earbuds Noise Cancelling",
+      "category": "Electronics",
+      "description": "True wireless earbuds with active noise cancellation and premium sound quality. Long battery life with wireless charging case included."
+    },
+    {
+      "id": 70,
+      "image": "https://picsum.photos/300/200?random=70",
+      "title": "Mixing Bowls Stainless Steel",
+      "category": "Home & Kitchen",
+      "description": "Set of nested stainless steel mixing bowls with non-slip bases. Multiple sizes perfect for baking, cooking, and food preparation tasks."
+    },
+    {
+      "id": 71,
+      "image": "https://picsum.photos/300/200?random=71",
+      "title": "Exercise Ball Stability",
+      "category": "Sports & Fitness",
+      "description": "Anti-burst stability ball for core strengthening and balance training. Includes exercise guide and pump for proper inflation."
+    },
+    {
+      "id": 72,
+      "image": "https://picsum.photos/300/200?random=72",
+      "title": "Bird Feeder Hanging",
+      "category": "Home & Garden",
+      "description": "Weather-resistant hanging bird feeder with multiple perches and seed compartments. Attracts various bird species to your backyard."
+    },
+    {
+      "id": 73,
+      "image": "https://picsum.photos/300/200?random=73",
+      "title": "USB Hub Multi-Port",
+      "category": "Electronics",
+      "description": "Compact USB hub with multiple ports for connecting peripherals. Plug-and-play design with fast data transfer speeds for all devices."
+    },
+    {
+      "id": 74,
+      "image": "https://picsum.photos/300/200?random=74",
+      "title": "Sunglasses Polarized",
+      "category": "Accessories",
+      "description": "Stylish polarized sunglasses with UV400 protection and scratch-resistant lenses. Reduces glare and eye strain in bright conditions."
+    },
+    {
+      "id": 75,
+      "image": "https://picsum.photos/300/200?random=75",
+      "title": "Fish Oil Omega-3",
+      "category": "Health & Wellness",
+      "description": "High-quality fish oil supplement rich in omega-3 fatty acids. Supports heart health, brain function, and joint mobility with purified oil."
+    },
+    {
+      "id": 76,
+      "image": "https://picsum.photos/300/200?random=76",
+      "title": "Packing Cubes Travel",
+      "category": "Travel",
+      "description": "Set of lightweight packing cubes in various sizes. Organizes luggage efficiently and compresses clothing to maximize suitcase space."
+    },
+    {
+      "id": 77,
+      "image": "https://picsum.photos/300/200?random=77",
+      "title": "Building Blocks Creative",
+      "category": "Toys & Games",
+      "description": "Creative building blocks set with unlimited construction possibilities. STEM educational toy that develops problem-solving and spatial skills."
+    },
+    {
+      "id": 78,
+      "image": "https://picsum.photos/300/200?random=78",
+      "title": "Nail Polish Set",
+      "category": "Beauty",
+      "description": "Collection of trending nail polish colors in chip-resistant formula. Quick-dry finish with glossy shine that lasts up to two weeks."
+    },
+    {
+      "id": 79,
+      "image": "https://picsum.photos/300/200?random=79",
+      "title": "Kettlebell Cast Iron",
+      "category": "Sports & Fitness",
+      "description": "Cast iron kettlebell with wide handle for comfortable grip. Versatile training tool for strength, cardio, and functional fitness workouts."
+    },
+    {
+      "id": 80,
+      "image": "https://picsum.photos/300/200?random=80",
+      "title": "Candle Scented Soy",
+      "category": "Home Decor",
+      "description": "Hand-poured soy candle with relaxing lavender scent. Clean-burning natural wax with 50-hour burn time and lead-free cotton wick."
+    },
+    {
+      "id": 81,
+      "image": "https://picsum.photos/300/200?random=81",
+      "title": "Cable Organizer Set",
+      "category": "Electronics",
+      "description": "Complete cable management solution with various clips and ties. Keeps workspace organized and prevents cable tangling and damage."
+    },
+    {
+      "id": 82,
+      "image": "https://picsum.photos/300/200?random=82",
+      "title": "Dress Casual Summer",
+      "category": "Clothing",
+      "description": "Lightweight summer dress in breathable fabric with flattering silhouette. Perfect for casual outings with comfortable fit and stylish design."
+    },
+    {
+      "id": 83,
+      "image": "https://picsum.photos/300/200?random=83",
+      "title": "Granola Bars Protein",
+      "category": "Food & Beverage",
+      "description": "High-protein granola bars with nuts, seeds, and dried fruit. Healthy snack option with natural ingredients and no artificial preservatives."
+    },
+    {
+      "id": 84,
+      "image": "https://picsum.photos/300/200?random=84",
+      "title": "File Cabinet Metal",
+      "category": "Home & Office",
+      "description": "Lockable metal file cabinet with full-extension drawers. Secure storage for important documents with anti-tilt mechanism for safety."
+    },
+    {
+      "id": 85,
+      "image": "https://picsum.photos/300/200?random=85",
+      "title": "Tennis Racket Professional",
+      "category": "Sports & Fitness",
+      "description": "Professional tennis racket with lightweight frame and optimal string tension. Designed for intermediate to advanced players seeking performance."
+    },
+    {
+      "id": 86,
+      "image": "https://picsum.photos/300/200?random=86",
+      "title": "Keychain Multi-Tool",
+      "category": "Accessories",
+      "description": "Compact multi-tool keychain with screwdrivers, bottle opener, and knife. Durable stainless steel construction for everyday carry convenience."
+    },
+    {
+      "id": 87,
+      "image": "https://picsum.photos/300/200?random=87",
+      "title": "Wind Chimes Bamboo",
+      "category": "Home & Garden",
+      "description": "Handcrafted bamboo wind chimes with soothing melodic tones. Weather-resistant construction creates peaceful sounds in gentle breezes."
+    },
+    {
+      "id": 88,
+      "image": "https://picsum.photos/300/200?random=88",
+      "title": "Science Fiction Novel",
+      "category": "Books",
+      "description": "Thrilling science fiction novel set in distant future with advanced technology. Award-winning author creates immersive world with compelling characters."
+    },
+    {
+      "id": 89,
+      "image": "https://picsum.photos/300/200?random=89",
+      "title": "Laptop Cooling Pad",
+      "category": "Electronics",
+      "description": "Adjustable laptop cooling pad with dual fans and multiple height settings. Prevents overheating while improving airflow and ergonomics."
+    },
+    {
+      "id": 90,
+      "image": "https://picsum.photos/300/200?random=90",
+      "title": "Measuring Cups Glass",
+      "category": "Home & Kitchen",
+      "description": "Heat-resistant glass measuring cups with clear measurement markings. Microwave and dishwasher safe for accurate cooking and baking."
+    },
+    {
+      "id": 91,
+      "image": "https://picsum.photos/300/200?random=91",
+      "title": "Balance Board Wooden",
+      "category": "Sports & Fitness",
+      "description": "Wooden balance board for core strengthening and stability training. Improves coordination and balance while engaging stabilizing muscles."
+    },
+    {
+      "id": 92,
+      "image": "https://picsum.photos/300/200?random=92",
+      "title": "Garden Hose Expandable",
+      "category": "Home & Garden",
+      "description": "Lightweight expandable garden hose that extends to full length when water flows. Compact storage with high-pressure spray nozzle included."
+    },
+    {
+      "id": 93,
+      "image": "https://picsum.photos/300/200?random=93",
+      "title": "Memory Foam Pillow",
+      "category": "Home & Bedroom",
+      "description": "Contoured memory foam pillow that supports natural neck alignment. Hypoallergenic material with breathable bamboo fiber cover."
+    },
+    {
+      "id": 94,
+      "image": "https://picsum.photos/300/200?random=94",
+      "title": "Sunhat Wide Brim",
+      "category": "Accessories",
+      "description": "Wide-brim sun hat with UPF 50+ protection and adjustable chin strap. Foldable design perfect for beach days and outdoor activities."
+    },
+    {
+      "id": 95,
+      "image": "https://picsum.photos/300/200?random=95",
+      "title": "Collagen Powder Unflavored",
+      "category": "Health & Wellness",
+      "description": "Pure collagen peptides powder that dissolves easily in hot or cold beverages. Supports skin elasticity, joint health, and muscle recovery."
+    },
+    {
+      "id": 96,
+      "image": "https://picsum.photos/300/200?random=96",
+      "title": "Toiletry Bag Hanging",
+      "category": "Travel",
+      "description": "Spacious hanging toiletry bag with multiple compartments and hook. Water-resistant material keeps toiletries organized during travel."
+    },
+    {
+      "id": 97,
+      "image": "https://picsum.photos/300/200?random=97",
+      "title": "Chess Set Wooden",
+      "category": "Toys & Games",
+      "description": "Handcrafted wooden chess set with carved pieces and folding board. Classic strategy game that improves critical thinking and concentration."
+    },
+    {
+      "id": 98,
+      "image": "https://picsum.photos/300/200?random=98",
+      "title": "Moisturizer Anti-Aging",
+      "category": "Beauty",
+      "description": "Advanced anti-aging moisturizer with retinol and hyaluronic acid. Reduces fine lines and wrinkles while deeply hydrating mature skin."
+    },
+    {
+      "id": 99,
+      "image": "https://picsum.photos/300/200?random=99",
+      "title": "Barbell Olympic Standard",
+      "category": "Sports & Fitness",
+      "description": "Olympic standard barbell with knurled grip and rotating sleeves. Professional-grade equipment suitable for serious strength training and powerlifting."
+    },
+    {
+      "id": 100,
+      "image": "https://picsum.photos/300/200?random=100",
+      "title": "Clock Wall Modern",
+      "category": "Home Decor",
+      "description": "Modern wall clock with silent movement and minimalist design. Large numbers provide easy time reading while complementing contemporary interiors."
+    },
+    {
+      "id": 101,
+      "image": "https://picsum.photos/300/200?random=101",
+      "title": "Surge Protector Smart",
+      "category": "Electronics",
+      "description": "Smart surge protector with USB ports and individual outlet control. Protects electronics from power surges while offering convenient charging options."
+    },
+    {
+      "id": 102,
+      "image": "https://picsum.photos/300/200?random=102",
+      "title": "Cardigan Lightweight",
+      "category": "Clothing",
+      "description": "Soft lightweight cardigan perfect for layering in transitional weather. Open-front design with three-quarter sleeves in versatile neutral color."
+    },
+    {
+      "id": 103,
+      "image": "https://picsum.photos/300/200?random=103",
+      "title": "Olive Oil Extra Virgin",
+      "category": "Food & Beverage",
+      "description": "Cold-pressed extra virgin olive oil from Mediterranean olives. Rich flavor and high antioxidant content perfect for cooking and salad dressings."
+    },
+    {
+      "id": 104,
+      "image": "https://picsum.photos/300/200?random=104",
+      "title": "Whiteboard Magnetic",
+      "category": "Home & Office",
+      "description": "Large magnetic whiteboard with aluminum frame and marker tray. Dry-erase surface ideal for brainstorming, planning, and presentations."
+    },
+    {
+      "id": 105,
+      "image": "https://picsum.photos/300/200?random=105",
+      "title": "Cycling Gloves Padded",
+      "category": "Sports & Fitness",
+      "description": "Padded cycling gloves with breathable mesh and gel palm inserts. Reduces hand fatigue and improves grip during long bike rides."
+    },
+    {
+      "id": 106,
+      "image": "https://picsum.photos/300/200?random=106",
+      "title": "Belt Genuine Leather",
+      "category": "Accessories",
+      "description": "Classic genuine leather belt with polished buckle and reinforced stitching. Timeless accessory that complements both casual and formal attire."
+    },
+    {
+      "id": 107,
+      "image": "https://picsum.photos/300/200?random=107",
+      "title": "Sprinkler System Automatic",
+      "category": "Home & Garden",
+      "description": "Programmable automatic sprinkler system with multiple zones and rain sensor. Efficient watering solution that conserves water while maintaining healthy lawns."
+    },
+    {
+      "id": 108,
+      "image": "https://picsum.photos/300/200?random=108",
+      "title": "History Book Ancient",
+      "category": "Books",
+      "description": "Comprehensive history of ancient civilizations with detailed maps and illustrations. Scholarly yet accessible exploration of humanity's earliest societies."
+    },
+    {
+      "id": 109,
+      "image": "https://picsum.photos/300/200?random=109",
+      "title": "Graphics Tablet Digital",
+      "category": "Electronics",
+      "description": "Professional graphics tablet with pressure-sensitive stylus and programmable buttons. Perfect for digital art, photo editing, and design work."
+    },
+    {
+      "id": 110,
+      "image": "https://picsum.photos/300/200?random=110",
+      "title": "Slow Cooker Programmable",
+      "category": "Home & Kitchen",
+      "description": "Programmable slow cooker with multiple heat settings and automatic keep-warm function. Makes meal preparation convenient with hands-off cooking."
+    },
+    {
+      "id": 111,
+      "image": "https://picsum.photos/300/200?random=111",
+      "title": "Agility Ladder Training",
+      "category": "Sports & Fitness",
+      "description": "Adjustable agility ladder for speed and coordination training. Improves footwork, quickness, and athletic performance for various sports."
+    },
+    {
+      "id": 112,
+      "image": "https://picsum.photos/300/200?random=112",
+      "title": "Planters Ceramic Set",
+      "category": "Home & Garden",
+      "description": "Set of ceramic planters in various sizes with drainage holes and saucers. Modern design perfect for indoor plants and herb gardens."
+    },
+    {
+      "id": 113,
+      "image": "https://picsum.photos/300/200?random=113",
+      "title": "Action Camera 4K",
+      "category": "Electronics",
+      "description": "Compact 4K action camera with image stabilization and waterproof housing. Captures stunning footage during outdoor adventures and extreme sports."
+    },
+    {
+      "id": 114,
+      "image": "https://picsum.photos/300/200?random=114",
+      "title": "Backpack Hiking Daypack",
+      "category": "Accessories",
+      "description": "Lightweight hiking daypack with hydration system compatibility and multiple pockets. Ergonomic design for comfortable all-day outdoor adventures."
+    },
+    {
+      "id": 115,
+      "image": "https://picsum.photos/300/200?random=115",
+      "title": "Magnesium Supplement",
+      "category": "Health & Wellness",
+      "description": "High-absorption magnesium supplement that supports muscle and nerve function. Helps reduce cramps and promotes restful sleep naturally."
+    },
+    {
+      "id": 116,
+      "image": "https://picsum.photos/300/200?random=116",
+      "title": "Passport Holder RFID",
+      "category": "Travel",
+      "description": "RFID-blocking passport holder with slots for cards and documents. Protects personal information while keeping travel essentials organized."
+    },
+    {
+      "id": 117,
+      "image": "https://picsum.photos/300/200?random=117",
+      "title": "Monopoly Board Game",
+      "category": "Toys & Games",
+      "description": "Classic Monopoly board game with traditional properties and game pieces. Timeless family entertainment that combines strategy with luck."
+    },
+    {
+      "id": 118,
+      "image": "https://picsum.photos/300/200?random=118",
+      "title": "Serum Vitamin C",
+      "category": "Beauty",
+      "description": "Potent vitamin C serum with antioxidants that brighten skin and reduce dark spots. Lightweight formula absorbs quickly for radiant complexion."
+    },
+    {
+      "id": 119,
+      "image": "https://picsum.photos/300/200?random=119",
+      "title": "Medicine Ball Weighted",
+      "category": "Sports & Fitness",
+      "description": "Durable medicine ball with textured grip surface for enhanced handling. Builds functional strength and power through dynamic movement patterns."
+    },
+    {
+      "id": 120,
+      "image": "https://picsum.photos/300/200?random=120",
+      "title": "Vase Glass Decorative",
+      "category": "Home Decor",
+      "description": "Elegant glass vase with contemporary design and clear finish. Perfect centerpiece for fresh flowers or standalone decorative accent piece."
+    },
+    {
+      "id": 121,
+      "image": "https://picsum.photos/300/200?random=121",
+      "title": "Hard Drive External",
+      "category": "Electronics",
+      "description": "High-capacity external hard drive with fast data transfer speeds. Reliable backup solution for photos, documents, and media files."
+    },
+    {
+      "id": 122,
+      "image": "https://picsum.photos/300/200?random=122",
+      "title": "Polo Shirt Cotton",
+      "category": "Clothing",
+      "description": "Classic cotton polo shirt with ribbed collar and cuffs. Versatile wardrobe staple suitable for casual and smart-casual occasions."
+    },
+    {
+      "id": 123,
+      "image": "https://picsum.photos/300/200?random=123",
+      "title": "Spices Organic Set",
+      "category": "Food & Beverage",
+      "description": "Collection of organic spices and herbs in airtight containers. Fresh aromatic seasonings to enhance flavor in cooking and baking."
+    },
+    {
+      "id": 124,
+      "image": "https://picsum.photos/300/200?random=124",
+      "title": "Bookshelf Wooden Five-Tier",
+      "category": "Home & Office",
+      "description": "Sturdy wooden bookshelf with five adjustable shelves. Classic design provides ample storage for books, decorations, and office supplies."
+    },
+    {
+      "id": 125,
+      "image": "https://picsum.photos/300/200?random=125",
+      "title": "Golf Balls Professional",
+      "category": "Sports & Fitness",
+      "description": "Professional-grade golf balls with aerodynamic dimple pattern. Designed for optimal distance, accuracy, and consistent performance on the course."
+    },
+    {
+      "id": 126,
+      "image": "https://picsum.photos/300/200?random=126",
+      "title": "Purse Crossbody Leather",
+      "category": "Accessories",
+      "description": "Stylish leather crossbody purse with adjustable strap and multiple compartments. Compact design perfect for hands-free convenience and security."
+    },
+    {
+      "id": 127,
+      "image": "https://picsum.photos/300/200?random=127",
+      "title": "Mosquito Net Outdoor",
+      "category": "Home & Garden",
+      "description": "Fine mesh mosquito netting for outdoor dining and relaxation areas. Easy installation provides protection from insects while maintaining visibility."
+    },
+    {
+      "id": 128,
+      "image": "https://picsum.photos/300/200?random=128",
+      "title": "Poetry Collection Contemporary",
+      "category": "Books",
+      "description": "Curated collection of contemporary poetry from diverse voices. Thought-provoking verses that explore modern themes and human experiences."
+    },
+    {
+      "id": 129,
+      "image": "https://picsum.photos/300/200?random=129",
+      "title": "Printer Wireless All-in-One",
+      "category": "Electronics",
+      "description": "Wireless all-in-one printer with scanning and copying capabilities. Mobile printing support and automatic document feeder for convenience."
+    },
+    {
+      "id": 130,
+      "image": "https://picsum.photos/300/200?random=130",
+      "title": "Blender High-Speed",
+      "category": "Home & Kitchen",
+      "description": "Powerful high-speed blender with multiple preset programs. Creates smooth smoothies, soups, and sauces with professional-quality results."
+    },
+    {
+      "id": 131,
+      "image": "https://picsum.photos/300/200?random=131",
+      "title": "Suspension Trainer Portable",
+      "category": "Sports & Fitness",
+      "description": "Portable suspension trainer for full-body workouts using body weight. Adjustable straps allow exercises for all fitness levels anywhere."
+    },
+    {
+      "id": 132,
+      "image": "https://picsum.photos/300/200?random=132",
+      "title": "Fountain Water Solar",
+      "category": "Home & Garden",
+      "description": "Solar-powered water fountain with multiple spray patterns and LED lights. Eco-friendly garden feature that attracts birds and creates ambiance."
+    },
+    {
+      "id": 133,
+      "image": "https://picsum.photos/300/200?random=133",
+      "title": "Drone Camera Beginner",
+      "category": "Electronics",
+      "description": "Easy-to-fly beginner drone with HD camera and altitude hold. Perfect introduction to aerial photography with stable flight controls."
+    },
+    {
+      "id": 134,
+      "image": "https://picsum.photos/300/200?random=134",
+      "title": "Scarf Infinity Knit",
+      "category": "Accessories",
+      "description": "Soft knit infinity scarf in versatile color that complements any outfit. Lightweight yet warm accessory perfect for layering in cool weather."
+    },
+    {
+      "id": 135,
+      "image": "https://picsum.photos/300/200?random=135",
+      "title": "Turmeric Supplement",
+      "category": "Health & Wellness",
+      "description": "High-potency turmeric supplement with black pepper extract for enhanced absorption. Natural anti-inflammatory support for joint health and wellness."
+    },
+    {
+      "id": 136,
+      "image": "https://picsum.photos/300/200?random=136",
+      "title": "Neck Pillow Inflatable",
+      "category": "Travel",
+      "description": "Compact inflatable neck pillow that deflates for easy packing. Ergonomic design provides comfortable support during flights and long journeys."
+    },
+    {
+      "id": 137,
+      "image": "https://picsum.photos/300/200?random=137",
+      "title": "Dice Set Gaming",
+      "category": "Toys & Games",
+      "description": "Complete polyhedral dice set for tabletop role-playing games. High-quality acrylic dice with easy-to-read numbers in matching colors."
+    },
+    {
+      "id": 138,
+      "image": "https://picsum.photos/300/200?random=138",
+      "title": "Concealer Full Coverage",
+      "category": "Beauty",
+      "description": "Full-coverage concealer that blends seamlessly and lasts all day. Buildable formula covers blemishes and dark circles without caking."
+    },
+    {
+      "id": 139,
+      "image": "https://picsum.photos/300/200?random=139",
+      "title": "Pull-Up Bar Doorway",
+      "category": "Sports & Fitness",
+      "description": "No-screw doorway pull-up bar with multiple grip positions. Supports various exercises for upper body strength training in limited space."
+    },
+    {
+      "id": 140,
+      "image": "https://picsum.photos/300/200?random=140",
+      "title": "Bookends Decorative Metal",
+      "category": "Home Decor",
+      "description": "Decorative metal bookends with artistic design and weighted base. Keeps books organized while adding sophisticated style to shelves."
+    },
+    {
+      "id": 141,
+      "image": "https://picsum.photos/300/200?random=141",
+      "title": "Router WiFi 6 Mesh",
+      "category": "Electronics",
+      "description": "Advanced WiFi 6 mesh router system with high-speed connectivity. Eliminates dead zones and provides seamless internet throughout large homes."
+    },
+    {
+      "id": 142,
+      "image": "https://picsum.photos/300/200?random=142",
+      "title": "Blazer Formal Women's",
+      "category": "Clothing",
+      "description": "Professional women's blazer with tailored fit and classic lapels. Versatile piece suitable for business meetings and formal occasions."
+    },
+    {
+      "id": 143,
+      "image": "https://picsum.photos/300/200?random=143",
+      "title": "Quinoa Organic Tri-Color",
+      "category": "Food & Beverage",
+      "description": "Organic tri-color quinoa blend with red, white, and black varieties. Complete protein source with nutty flavor and fluffy texture."
+    },
+    {
+      "id": 144,
+      "image": "https://picsum.photos/300/200?random=144",
+      "title": "Desk Organizer Bamboo",
+      "category": "Home & Office",
+      "description": "Sustainable bamboo desk organizer with multiple compartments. Keeps pens, paper clips, and office supplies neatly organized and accessible."
+    },
+    {
+      "id": 145,
+      "image": "https://picsum.photos/300/200?random=145",
+      "title": "Badminton Racket Lightweight",
+      "category": "Sports & Fitness",
+      "description": "Lightweight badminton racket with flexible shaft and comfortable grip. Designed for recreational players seeking good control and maneuverability."
+    },
+    {
+      "id": 146,
+      "image": "https://picsum.photos/300/200?random=146",
+      "title": "Phone Ring Holder",
+      "category": "Accessories",
+      "description": "Adjustable phone ring holder with 360-degree rotation and strong adhesive. Provides secure grip and doubles as hands-free stand."
+    },
+    {
+      "id": 147,
+      "image": "https://picsum.photos/300/200?random=147",
+      "title": "Compost Bin Tumbling",
+      "category": "Home & Garden",
+      "description": "Dual-chamber tumbling compost bin with aeration system. Efficiently converts kitchen scraps and yard waste into nutrient-rich compost."
+    },
+    {
+      "id": 148,
+      "image": "https://picsum.photos/300/200?random=148",
+      "title": "Art Book Photography",
+      "category": "Books",
+      "description": "Stunning photography art book featuring landscapes from around the world. Large format with high-quality prints showcases natural beauty."
+    },
+    {
+      "id": 149,
+      "image": "https://picsum.photos/300/200?random=149",
+      "title": "Smart Scale Body Composition",
+      "category": "Electronics",
+      "description": "Smart body composition scale that tracks weight, BMI, and muscle mass. Syncs with fitness apps for comprehensive health monitoring."
+    },
+    {
+      "id": 150,
+      "image": "https://picsum.photos/300/200?random=150",
+      "title": "Food Processor Multi-Function",
+      "category": "Home & Kitchen",
+      "description": "Versatile food processor with multiple blades and attachments. Chops, slices, shreds, and purees ingredients for efficient meal preparation."
+    },
+    {
+      "id": 151,
+      "image": "https://picsum.photos/300/200?random=151",
+      "title": "Yoga Block Cork Set",
+      "category": "Sports & Fitness",
+      "description": "Set of natural cork yoga blocks for support and alignment. Sustainable material provides stability during poses and stretches."
+    },
+    {
+      "id": 152,
+      "image": "https://picsum.photos/300/200?random=152",
+      "title": "Fire Pit Portable Steel",
+      "category": "Home & Garden",
+      "description": "Portable steel fire pit with removable ash pan and spark screen. Creates cozy outdoor gathering space for camping and backyard entertainment."
+    },
+    {
+      "id": 153,
+      "image": "https://picsum.photos/300/200?random=153",
+      "title": "Smart Watch Fitness Tracker",
+      "category": "Electronics",
+      "description": "Advanced fitness tracker with heart rate monitoring and GPS tracking. Comprehensive health insights with smartphone connectivity and long battery life."
+    },
+    {
+      "id": 154,
+      "image": "https://picsum.photos/300/200?random=154",
+      "title": "Gloves Winter Touchscreen",
+      "category": "Accessories",
+      "description": "Warm winter gloves with touchscreen-compatible fingertips. Thermal lining and water-resistant exterior keep hands comfortable in cold weather."
+    },
+    {
+      "id": 155,
+      "image": "https://picsum.photos/300/200?random=155",
+      "title": "Vitamin D3 High Potency",
+      "category": "Health & Wellness",
+      "description": "High-potency vitamin D3 supplement for bone health and immune support. Easy-to-swallow softgels with optimal absorption formula."
+    },
+    {
+      "id": 156,
+      "image": "https://picsum.photos/300/200?random=156",
+      "title": "Money Belt Hidden Security",
+      "category": "Travel",
+      "description": "Discreet security money belt worn under clothing for travel safety. RFID-blocking material protects cards and cash from theft."
+    },
+    {
+      "id": 157,
+      "image": "https://picsum.photos/300/200?random=157",
+      "title": "Coloring Books Adult Mandala",
+      "category": "Toys & Games",
+      "description": "Intricate mandala coloring books for adult relaxation and stress relief. Detailed designs promote mindfulness and creative expression."
+    },
+    {
+      "id": 158,
+      "image": "https://picsum.photos/300/200?random=158",
+      "title": "Foundation Liquid Natural",
+      "category": "Beauty",
+      "description": "Natural liquid foundation with buildable coverage and SPF protection. Lightweight formula blends seamlessly for flawless, natural-looking finish."
+    },
+    {
+      "id": 159,
+      "image": "https://picsum.photos/300/200?random=159",
+      "title": "Treadmill Folding Compact",
+      "category": "Sports & Fitness",
+      "description": "Space-saving folding treadmill with incline adjustment and preset programs. Compact design perfect for home fitness in limited space."
+    },
+    {
+      "id": 160,
+      "image": "https://picsum.photos/300/200?random=160",
+      "title": "Lamp Floor Arc Modern",
+      "category": "Home Decor",
+      "description": "Modern arc floor lamp with adjustable shade and marble base. Provides ambient lighting while making sophisticated design statement."
+    },
+    {
+      "id": 161,
+      "image": "https://picsum.photos/300/200?random=161",
+      "title": "Headset Gaming Wireless",
+      "category": "Electronics",
+      "description": "Premium wireless gaming headset with surround sound and noise-canceling microphone. Long battery life and comfortable padding for extended gaming."
+    },
+    {
+      "id": 162,
+      "image": "https://picsum.photos/300/200?random=162",
+      "title": "Hoodie Fleece Lined",
+      "category": "Clothing",
+      "description": "Comfortable fleece-lined hoodie with kangaroo pocket and drawstring hood. Soft fabric blend provides warmth and casual style."
+    },
+    {
+      "id": 163,
+      "image": "https://picsum.photos/300/200?random=163",
+      "title": "Nuts Mixed Raw Organic",
+      "category": "Food & Beverage",
+      "description": "Premium mix of raw organic nuts including almonds, walnuts, and cashews. Healthy snack packed with protein and healthy fats."
+    },
+    {
+      "id": 164,
+      "image": "https://picsum.photos/300/200?random=164",
+      "title": "Paper Shredder Cross-Cut",
+      "category": "Home & Office",
+      "description": "Cross-cut paper shredder with large capacity bin and auto-start feature. Securely destroys sensitive documents for identity protection."
+    },
+    {
+      "id": 165,
+      "image": "https://picsum.photos/300/200?random=165",
+      "title": "Basketball Official Size",
+      "category": "Sports & Fitness",
+      "description": "Official size basketball with deep channel design and composite leather cover. Professional quality for indoor and outdoor play."
+    },
+    {
+      "id": 166,
+      "image": "https://picsum.photos/300/200?random=166",
+      "title": "Umbrella Compact Windproof",
+      "category": "Accessories",
+      "description": "Compact windproof umbrella with automatic open/close button. Reinforced frame and water-repellent canopy withstand strong winds."
+    },
+    {
+      "id": 167,
+      "image": "https://picsum.photos/300/200?random=167",
+      "title": "Greenhouse Mini Indoor",
+      "category": "Home & Garden",
+      "description": "Compact indoor greenhouse with adjustable shelves and humidity control. Perfect for starting seedlings and growing herbs year-round."
+    },
+    {
+      "id": 168,
+      "image": "https://picsum.photos/300/200?random=168",
+      "title": "Mystery Novel Bestselling",
+      "category": "Books",
+      "description": "Bestselling mystery novel with intricate plot twists and compelling characters. Page-turning thriller that keeps readers guessing until the end."
+    },
+    {
+      "id": 169,
+      "image": "https://picsum.photos/300/200?random=169",
+      "title": "Streaming Device 4K HDR",
+      "category": "Electronics",
+      "description": "Compact 4K HDR streaming device with voice remote control. Access thousands of streaming channels and apps with crystal-clear picture quality."
+    },
+    {
+      "id": 170,
+      "image": "https://picsum.photos/300/200?random=170",
+      "title": "Dutch Oven Cast Iron",
+      "category": "Home & Kitchen",
+      "description": "Versatile cast iron Dutch oven perfect for braising, roasting, and baking. Even heat distribution and enamel coating prevent sticking."
+    },
+    {
+      "id": 171,
+      "image": "https://picsum.photos/300/200?random=171",
+      "title": "Resistance Loop Bands",
+      "category": "Sports & Fitness",
+      "description": "Set of resistance loop bands in varying strengths for targeted muscle training. Compact equipment for glute activation and physical therapy."
+    },
+    {
+      "id": 172,
+      "image": "https://picsum.photos/300/200?random=172",
+      "title": "Garden Tools Set Basic",
+      "category": "Home & Garden",
+      "description": "Essential garden tools set including trowel, weeder, and pruning shears. Ergonomic handles and durable construction for comfortable gardening."
+    },
+    {
+      "id": 173,
+      "image": "https://picsum.photos/300/200?random=173",
+      "title": "VR Headset Entry Level",
+      "category": "Electronics",
+      "description": "Entry-level VR headset compatible with smartphones for immersive gaming and entertainment. Adjustable straps and lens for comfortable viewing."
+    },
+    {
+      "id": 174,
+      "image": "https://picsum.photos/300/200?random=174",
+      "title": "Earrings Sterling Silver",
+      "category": "Accessories",
+      "description": "Elegant sterling silver earrings with hypoallergenic posts. Classic design suitable for everyday wear or special occasions."
+    },
+    {
+      "id": 175,
+      "image": "https://picsum.photos/300/200?random=175",
+      "title": "Ashwagandha Supplement",
+      "category": "Health & Wellness",
+      "description": "Standardized ashwagandha extract capsules for stress management and adaptogenic support. Natural herb traditionally used for mental clarity."
+    },
+    {
+      "id": 176,
+      "image": "https://picsum.photos/300/200?random=176",
+      "title": "Compression Socks Travel",
+      "category": "Travel",
+      "description": "Graduated compression socks that improve circulation during long flights. Moisture-wicking fabric and cushioned sole for comfort during travel."
+    },
+    {
+      "id": 177,
+      "image": "https://picsum.photos/300/200?random=177",
+      "title": "Card Game Cooperative",
+      "category": "Toys & Games",
+      "description": "Cooperative card game where players work together to achieve common goals. Strategic gameplay that encourages teamwork and communication."
+    }
+  ]
+}
